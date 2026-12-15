@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+}
+
+#hero-div {
+    padding-top: 33px;
+    padding-bottom: 34px;
+    background-color: #6943FF;
+    margin: 0;
+    /* display: flex; */
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 28px;
+    text-align: center;
+    font-weight: extra-bold;
+}
+
+#theme-btn {
+    cursor: pointer;
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    background-color: rgba(0, 0, 0, 0);
+    color: #3D3D3D;
+    border: none;
+    border-radius: 4px;
+    height: 32px;
+    width: 32px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 24px;
+}
+
+#input-el {
+    font-size: 58px;
+    font-weight: extra-bold;
+    text-align: center;
+    display: block;
+    color: white;
+    background-color: #6943FF;
+    border: 2px solid #B295FF;
+    border-radius: 6px;
+    margin: 0 auto 25px auto;
+    height: 83px;
+    width: 150px;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+#convert-btn {
+    display: block;
+    margin: 0 auto 0 auto;
+    background-color: white;
+    color: #3D3D3D;
+    border: 2px solid white;
+    font-size: medium;
+    border-radius: 4px;
+    cursor: pointer;
+    height: 42px;
+    width: 150px;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 25px;
+}
+
+.container div {
+    width: 500px;
+    min-width: 500px;
+    height: 109px;
+    margin: 10px auto;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 14px;
+}
+
+.container.light {
+    background-color: #F4F4F4;
+}
+
+.container.light div {
+    background-color: white;
+}
+
+.container.dark {
+    background-color: #1F2937;
+}
+
+.container.dark div {
+    background-color: #273549;
+}
+
+.container div h2 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.container.light div h2 {
+    color: #5A537B;
+}
+
+.container.light div p {
+    color: #353535;
+}
+
+.container.dark div h2 {
+    color: #CCC1FF;
+}
+
+.container.dark div p {
+    color: #FFFFFF;
+}
+
+.error-p {
+    color: red;
+    font-size: x-large;
+}
